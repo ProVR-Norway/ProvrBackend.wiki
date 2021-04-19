@@ -1,3 +1,5 @@
-Welcome to the ProvrBackend wiki!
+Welcome to the ProVRBackend wiki!
 
-# Hello!
+# About this wiki
+
+This wiki contains important details about the implementation of the backend.
