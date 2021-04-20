@@ -16,5 +16,5 @@ Without enabling `Public IP` under the settings of the Cloud SQL instance, you w
 
 When `Public IP` is enabled you will need to select your current IP Address. When your IP has been added, you can access the server through the Cloud Shell by using the following command: `gcloud sql connect <NAME-OF-CLOUD-SQL-INSTANCE> -u <USERNAME-OF-THE-CLOUD-SQL-INSTANCE>`
 
-To make a connection to the Cloud SQL instance from Cloud Run you will need to make sure that they are both in the same region (e.g. `us-west1`). In addition, they will need to run on the same network in Google Cloud. In most cases this network will be called `Default`.
+To make a connection to the Cloud SQL instance from Cloud Run you will need to make sure that they are both in the same region (e.g. `us-west1`). In addition, they will need to run on the same network in Google Cloud. In most cases this network will be called `default`.
 
