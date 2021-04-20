@@ -1,4 +1,4 @@
-Welcome to the ProVRBackend wiki!
+Welcome to this wiki!
 
 # About this wiki 📚
 
