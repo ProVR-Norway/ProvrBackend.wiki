@@ -6,13 +6,13 @@ To host our MySQL database we used a Google Cloud service called Cloud SQL. This
 
 All sensitive data for the database is stored as GitHub secrets. To find the values of these you will need to check the info about the Cloud SQL instance on Google Cloud. 
 
-> ❗️**Note**: The host of the MySQL is set to the value under `Private IP address`. Do not use the public one!
+> **Note**: The host of the MySQL is set to the value under `Private IP address`. Do not use the public one!
 
 ### Accessing the instance
 
 Without enabling `Public IP` under the settings of the Cloud SQL instance, you will not be able to access the server without it happening through a service running on Cloud Run.
 
-> ❗️**Note**: The service running on Cloud Run will not be able to access the MySQL server unless it is connected to it! This happens in the GitHub Action workflow-file, but it can be done manually also (`EDIT & DEPLOY NEW REVISION` < `CONNECTIONS` < `Cloud SQL connections`).
+> **Note**: The service running on Cloud Run will not be able to access the MySQL server unless it is connected to it! This happens in the GitHub Action workflow-file, but it can be done manually also (`EDIT & DEPLOY NEW REVISION` < `CONNECTIONS` < `Cloud SQL connections`).
 
 When `Public IP` is enabled you will need to select your current IP Address. When your IP has been added, you can access the server through the Cloud Shell by using the following command: `gcloud sql connect <NAME-OF-CLOUD-SQL-INSTANCE> -u <USERNAME-OF-THE-CLOUD-SQL-INSTANCE>`
 
